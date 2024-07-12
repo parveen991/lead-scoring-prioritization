@@ -1,0 +1,498 @@
+LeadSource,JobTitle,CompanySize,City,EmailsOpened,LinksClicked,PagesVisited,DownloadedBrochure,ContactedSupport,DaysSinceLastActivity
+Google Ads,CEO,201-500,Delhi,1.0,7,8.0,0,0,43
+Cold Call,Intern,11-50,,0.0,6,15.0,0,0,8
+Event,Director,1-10,Chennai,5.0,8,10.0,0,0,17
+LinkedIn,Director,51-200,Hyderabad,4.0,2,7.0,0,0,48
+Cold Call,VP,11-50,Mumbai,5.0,3,12.0,0,0,53
+Google Ads,Specialist,11-50,,3.0,3,8.0,0,0,13
+LinkedIn,Coordinator,51-200,Hyderabad,5.0,7,5.0,0,1,36
+Cold Call,CEO,501-1000,Pune,5.0,8,13.0,1,0,5
+Event,Coordinator,1-10,,5.0,5,6.0,1,0,43
+Event,Specialist,501-1000,Hyderabad,1.0,3,15.0,1,1,51
+Google Ads,Founder,1-10,Hyderabad,3.0,6,9.0,1,1,26
+Google Ads,VP,201-500,Pune,5.0,1,12.0,0,0,40
+Website,Intern,51-200,Chennai,3.0,6,12.0,0,1,30
+LinkedIn,Intern,201-500,Hyderabad,2.0,3,2.0,1,1,25
+LinkedIn,Coordinator,201-500,Pune,3.0,0,4.0,0,0,47
+Event,Analyst,501-1000,Pune,1.0,2,10.0,0,1,8
+Referral,Manager,11-50,,0.0,7,13.0,0,1,8
+Website,Director,201-500,Pune,2.0,7,13.0,0,0,34
+Website,Coordinator,1-10,Delhi,1.0,7,9.0,0,0,46
+Google Ads,Intern,51-200,Chennai,0.0,1,8.0,0,1,35
+Referral,VP,11-50,,1.0,6,15.0,0,0,1
+LinkedIn,CEO,1-10,Pune,0.0,5,12.0,0,0,18
+Referral,Analyst,1000+,Kolkata,2.0,0,12.0,0,0,27
+Event,Specialist,11-50,Bangalore,3.0,1,10.0,0,1,20
+Event,Head,1-10,Delhi,1.0,6,6.0,0,0,60
+Cold Call,CEO,1-10,Hyderabad,2.0,2,8.0,0,0,3
+Website,Founder,201-500,Bangalore,2.0,2,3.0,0,0,29
+Referral,Director,51-200,Bangalore,4.0,0,4.0,0,1,43
+Event,Head,1-10,Chennai,2.0,2,1.0,0,0,13
+Website,Intern,1-10,Delhi,2.0,5,8.0,1,0,50
+Website,Coordinator,1000+,,5.0,2,8.0,0,0,36
+LinkedIn,Director,1000+,Kolkata,0.0,5,1.0,0,0,34
+Google Ads,Head,501-1000,Hyderabad,0.0,3,12.0,0,0,55
+Website,Coordinator,1000+,Bangalore,1.0,6,7.0,0,0,25
+Referral,Specialist,51-200,,1.0,7,10.0,0,0,7
+Website,Founder,1-10,Kolkata,3.0,2,8.0,0,0,39
+Referral,Director,1-10,Mumbai,0.0,2,8.0,0,0,47
+Cold Call,Founder,201-500,Delhi,4.0,5,13.0,0,1,48
+Event,Coordinator,1000+,Pune,5.0,8,,0,0,24
+Google Ads,Analyst,201-500,Hyderabad,0.0,1,6.0,0,0,15
+Event,CEO,501-1000,,0.0,0,2.0,0,0,32
+Google Ads,Specialist,1-10,,5.0,1,3.0,0,0,46
+Referral,Intern,51-200,Mumbai,5.0,7,5.0,1,0,32
+Google Ads,Head,11-50,Chennai,2.0,3,5.0,0,0,34
+Event,CEO,1-10,Delhi,5.0,7,12.0,0,0,49
+LinkedIn,Intern,1000+,Hyderabad,5.0,7,2.0,1,0,17
+Event,Coordinator,51-200,Chennai,4.0,8,2.0,1,0,48
+LinkedIn,Founder,1000+,Pune,5.0,7,15.0,0,0,10
+LinkedIn,VP,1-10,Kolkata,1.0,0,9.0,0,0,51
+Google Ads,VP,501-1000,Chennai,2.0,1,2.0,0,0,54
+Cold Call,Intern,201-500,Delhi,,7,8.0,0,0,31
+Google Ads,VP,1-10,Mumbai,4.0,7,15.0,0,0,4
+Cold Call,Director,11-50,Mumbai,5.0,5,11.0,1,1,47
+Website,Founder,1-10,Chennai,5.0,4,10.0,0,0,34
+Referral,Specialist,1-10,Pune,2.0,2,6.0,0,0,52
+Website,Coordinator,1000+,Hyderabad,1.0,3,4.0,1,0,55
+LinkedIn,Manager,11-50,Bangalore,4.0,8,9.0,0,0,51
+Cold Call,VP,201-500,,5.0,8,14.0,0,0,6
+Referral,Manager,1000+,,1.0,7,11.0,0,0,24
+Event,CEO,501-1000,Hyderabad,3.0,4,4.0,0,0,50
+Google Ads,Head,201-500,,3.0,6,10.0,0,0,60
+Cold Call,Director,501-1000,Hyderabad,1.0,3,7.0,0,0,28
+LinkedIn,VP,201-500,Hyderabad,5.0,8,12.0,0,0,38
+Website,Director,11-50,Hyderabad,3.0,8,15.0,0,1,40
+LinkedIn,Manager,1-10,Delhi,3.0,1,13.0,0,0,18
+Referral,Director,1000+,Chennai,5.0,3,7.0,1,0,15
+Google Ads,Head,11-50,,4.0,6,5.0,1,0,17
+LinkedIn,CEO,11-50,,1.0,4,12.0,0,0,39
+Google Ads,VP,501-1000,Pune,4.0,5,13.0,1,0,24
+LinkedIn,Specialist,1000+,Pune,1.0,1,4.0,0,0,6
+Cold Call,Head,1-10,Kolkata,4.0,0,6.0,0,0,40
+Cold Call,Head,51-200,Delhi,1.0,5,9.0,1,1,43
+Cold Call,Manager,11-50,Pune,1.0,4,15.0,0,0,57
+Referral,Intern,51-200,Delhi,3.0,6,3.0,0,0,19
+Website,Director,1-10,Pune,3.0,5,4.0,0,0,10
+Website,Director,1-10,,2.0,5,11.0,0,0,48
+Cold Call,Head,51-200,,2.0,6,9.0,0,0,58
+LinkedIn,Manager,51-200,Mumbai,0.0,1,13.0,0,0,42
+Google Ads,Manager,51-200,Delhi,4.0,4,3.0,0,0,27
+Event,CEO,1000+,Bangalore,2.0,1,4.0,0,0,50
+Referral,VP,1-10,Chennai,5.0,6,14.0,1,0,14
+Google Ads,Intern,501-1000,Bangalore,3.0,2,4.0,0,0,31
+Cold Call,Intern,201-500,,2.0,1,12.0,0,0,5
+Event,Analyst,1000+,Pune,2.0,5,4.0,0,0,44
+LinkedIn,Specialist,11-50,Delhi,0.0,6,15.0,0,1,59
+Cold Call,Intern,11-50,Delhi,5.0,0,10.0,0,1,15
+Google Ads,Analyst,501-1000,Bangalore,2.0,0,4.0,0,0,5
+LinkedIn,Head,1-10,Delhi,2.0,3,13.0,1,1,2
+Website,Manager,1-10,Chennai,0.0,8,14.0,0,0,24
+Referral,Founder,51-200,Pune,3.0,6,1.0,1,0,57
+LinkedIn,Manager,501-1000,,2.0,8,7.0,0,1,2
+Cold Call,CEO,1000+,Pune,1.0,3,8.0,0,1,17
+Cold Call,Specialist,1-10,,2.0,5,12.0,0,0,35
+Event,Head,51-200,Delhi,2.0,5,15.0,1,0,22
+Website,Specialist,11-50,,3.0,3,7.0,0,1,1
+Cold Call,Founder,51-200,Pune,3.0,1,8.0,0,0,45
+Event,Director,201-500,Hyderabad,3.0,2,14.0,0,0,40
+Google Ads,Coordinator,201-500,Kolkata,1.0,2,15.0,0,0,30
+Referral,Intern,1000+,,0.0,6,7.0,1,1,54
+Referral,VP,11-50,Hyderabad,5.0,4,2.0,0,0,20
+Referral,Coordinator,11-50,Pune,0.0,3,15.0,0,1,37
+Referral,Manager,1-10,,3.0,6,8.0,0,0,40
+Cold Call,Analyst,51-200,Bangalore,4.0,7,15.0,0,1,29
+Cold Call,Intern,11-50,Hyderabad,1.0,7,6.0,0,0,36
+Cold Call,Founder,201-500,Pune,0.0,4,2.0,1,0,49
+Event,,201-500,Bangalore,5.0,1,10.0,0,0,5
+LinkedIn,Head,11-50,Hyderabad,0.0,1,7.0,0,1,11
+Event,Specialist,501-1000,Hyderabad,2.0,2,5.0,0,0,37
+Cold Call,Coordinator,201-500,Mumbai,0.0,5,11.0,0,0,17
+LinkedIn,Intern,11-50,Chennai,0.0,8,6.0,0,0,44
+Cold Call,Manager,11-50,,1.0,0,2.0,0,0,37
+Referral,Analyst,201-500,Chennai,2.0,2,11.0,0,0,30
+Event,Analyst,11-50,Hyderabad,2.0,2,1.0,0,0,53
+Event,Director,1-10,Pune,4.0,3,4.0,0,1,50
+Google Ads,CEO,201-500,Kolkata,0.0,7,8.0,0,1,18
+LinkedIn,Specialist,51-200,Kolkata,0.0,5,8.0,0,0,14
+LinkedIn,VP,1000+,Chennai,4.0,3,1.0,0,1,3
+Cold Call,Director,11-50,Kolkata,2.0,4,2.0,0,0,25
+Referral,VP,1000+,Pune,0.0,7,3.0,1,0,16
+LinkedIn,CEO,11-50,,3.0,1,4.0,1,0,43
+Event,Founder,51-200,Hyderabad,2.0,3,3.0,0,0,8
+Referral,Head,51-200,Kolkata,4.0,6,10.0,0,0,13
+Referral,Coordinator,501-1000,Delhi,5.0,1,4.0,0,0,11
+LinkedIn,Analyst,1000+,Chennai,3.0,8,4.0,0,1,58
+Google Ads,Manager,1000+,Mumbai,5.0,8,4.0,0,0,7
+Event,Specialist,11-50,Bangalore,4.0,2,7.0,0,0,55
+Google Ads,Specialist,11-50,Hyderabad,1.0,1,3.0,1,0,27
+Referral,Founder,1000+,Pune,2.0,7,10.0,1,0,35
+Referral,Intern,51-200,Chennai,3.0,8,10.0,0,0,32
+Cold Call,Analyst,51-200,Pune,1.0,6,5.0,0,0,49
+Event,VP,201-500,Kolkata,3.0,0,2.0,1,0,45
+Website,Specialist,11-50,Bangalore,1.0,6,3.0,0,0,45
+Website,Coordinator,501-1000,Pune,3.0,5,12.0,0,0,11
+LinkedIn,Analyst,501-1000,Chennai,3.0,5,11.0,1,1,38
+LinkedIn,CEO,11-50,Mumbai,1.0,6,12.0,1,0,13
+Website,Founder,11-50,Delhi,0.0,5,10.0,0,0,37
+Google Ads,Head,201-500,,4.0,7,15.0,0,0,60
+Cold Call,Analyst,201-500,Chennai,2.0,2,1.0,0,0,23
+Website,Coordinator,11-50,Kolkata,2.0,6,7.0,0,0,17
+Referral,Specialist,201-500,Kolkata,4.0,1,4.0,0,0,24
+Website,Manager,501-1000,Delhi,1.0,3,15.0,0,0,23
+Website,Director,1-10,Kolkata,2.0,5,2.0,0,0,49
+Website,Founder,11-50,,4.0,3,4.0,0,0,7
+Google Ads,Director,51-200,,0.0,5,7.0,0,0,24
+Cold Call,Intern,11-50,Hyderabad,3.0,6,7.0,1,0,17
+Referral,Coordinator,1-10,Pune,2.0,5,3.0,1,0,56
+Website,VP,201-500,Chennai,1.0,3,4.0,0,0,18
+Referral,CEO,51-200,Hyderabad,2.0,3,3.0,0,1,58
+Event,VP,501-1000,Mumbai,4.0,6,13.0,0,1,52
+Event,Analyst,1000+,,5.0,5,1.0,0,1,31
+Google Ads,VP,1000+,Pune,3.0,5,8.0,0,0,2
+LinkedIn,Director,501-1000,Bangalore,5.0,5,5.0,0,0,7
+Event,Manager,501-1000,Bangalore,2.0,2,13.0,0,0,44
+Referral,VP,501-1000,Kolkata,4.0,5,10.0,0,0,47
+LinkedIn,CEO,11-50,Pune,1.0,0,8.0,0,0,25
+Cold Call,Manager,201-500,Mumbai,4.0,3,14.0,0,1,9
+Event,Director,11-50,Pune,4.0,5,15.0,0,0,19
+Referral,VP,501-1000,Delhi,5.0,6,15.0,0,0,56
+Event,Specialist,1000+,Delhi,4.0,6,2.0,1,0,34
+Event,Intern,1000+,Pune,3.0,3,4.0,0,0,12
+Referral,Head,1-10,Hyderabad,3.0,8,15.0,0,1,34
+Event,Manager,1-10,Bangalore,5.0,0,6.0,1,0,14
+Google Ads,Coordinator,1000+,,5.0,6,10.0,0,0,1
+LinkedIn,Director,1000+,Mumbai,3.0,8,9.0,0,0,43
+Website,Specialist,501-1000,Kolkata,0.0,6,4.0,0,0,21
+Referral,Analyst,501-1000,Kolkata,2.0,3,12.0,0,0,29
+Google Ads,Coordinator,501-1000,Mumbai,3.0,5,13.0,0,0,42
+Google Ads,Director,51-200,Hyderabad,2.0,1,12.0,0,0,48
+Website,CEO,51-200,Bangalore,4.0,7,7.0,0,1,11
+Event,Coordinator,501-1000,Kolkata,5.0,4,4.0,0,1,2
+Event,CEO,501-1000,Kolkata,2.0,2,8.0,0,0,37
+Website,Founder,1000+,,5.0,3,4.0,0,1,59
+Website,Intern,501-1000,Pune,4.0,2,5.0,0,0,14
+Website,Manager,51-200,,4.0,3,1.0,0,1,30
+Referral,Manager,201-500,Bangalore,4.0,4,9.0,0,0,5
+Google Ads,Manager,501-1000,Chennai,2.0,8,4.0,0,0,14
+Event,VP,11-50,Bangalore,0.0,7,6.0,1,1,13
+Google Ads,CEO,1-10,Kolkata,5.0,7,13.0,1,0,41
+Website,Head,1000+,Mumbai,4.0,8,4.0,0,0,49
+Referral,Coordinator,11-50,Bangalore,4.0,8,10.0,1,0,42
+Referral,Director,201-500,Delhi,4.0,2,13.0,1,0,43
+LinkedIn,Manager,501-1000,Hyderabad,0.0,7,14.0,1,1,21
+Referral,Specialist,201-500,Kolkata,1.0,0,1.0,0,0,52
+Website,VP,1-10,Chennai,0.0,8,1.0,1,0,13
+Referral,Intern,11-50,Mumbai,5.0,7,1.0,0,0,5
+Event,Coordinator,51-200,,1.0,5,7.0,0,0,5
+Event,Coordinator,1-10,Delhi,4.0,1,2.0,0,1,26
+LinkedIn,Director,201-500,Chennai,1.0,4,5.0,1,0,39
+Cold Call,CEO,1000+,Delhi,2.0,7,1.0,0,0,42
+LinkedIn,Head,11-50,Hyderabad,5.0,2,15.0,0,0,43
+Cold Call,Founder,11-50,Delhi,5.0,4,5.0,0,0,33
+LinkedIn,Analyst,501-1000,Chennai,0.0,4,1.0,1,0,49
+Google Ads,CEO,1-10,Delhi,3.0,8,10.0,1,1,16
+LinkedIn,Founder,51-200,Chennai,4.0,0,2.0,0,0,54
+Google Ads,Intern,51-200,Kolkata,1.0,3,6.0,0,0,56
+LinkedIn,Director,1000+,Chennai,2.0,2,1.0,0,0,9
+Cold Call,Coordinator,11-50,Hyderabad,0.0,6,12.0,1,0,38
+Google Ads,Founder,1000+,Bangalore,1.0,4,5.0,0,1,27
+Website,Director,501-1000,Pune,3.0,7,4.0,1,0,20
+Referral,Head,51-200,Chennai,1.0,6,15.0,0,0,60
+Cold Call,VP,1-10,Kolkata,5.0,2,13.0,1,0,36
+Website,Manager,1-10,Kolkata,1.0,3,15.0,0,0,19
+Google Ads,CEO,201-500,Pune,4.0,6,14.0,0,0,5
+Cold Call,Coordinator,51-200,,5.0,6,8.0,1,0,52
+Event,Head,501-1000,Mumbai,2.0,4,14.0,1,0,45
+Event,Founder,501-1000,Kolkata,3.0,8,2.0,1,0,35
+Cold Call,VP,11-50,Pune,1.0,6,7.0,0,0,14
+Google Ads,Analyst,11-50,Pune,4.0,8,1.0,0,0,28
+Website,VP,11-50,Pune,4.0,4,15.0,0,0,30
+Website,Director,1000+,Chennai,0.0,1,11.0,0,0,4
+Google Ads,Manager,11-50,Delhi,1.0,8,4.0,0,0,14
+LinkedIn,Manager,501-1000,Mumbai,4.0,8,6.0,0,0,40
+Google Ads,Analyst,11-50,Mumbai,1.0,0,7.0,0,0,40
+Cold Call,Manager,501-1000,Chennai,1.0,5,5.0,0,0,12
+LinkedIn,VP,51-200,Kolkata,5.0,4,12.0,0,0,25
+Event,Director,1-10,Hyderabad,2.0,5,2.0,1,0,29
+Website,Founder,11-50,Bangalore,1.0,8,1.0,1,0,34
+Cold Call,Specialist,201-500,Kolkata,1.0,2,11.0,0,1,15
+Event,Founder,201-500,Kolkata,2.0,4,6.0,0,0,60
+Event,Coordinator,51-200,Hyderabad,4.0,1,10.0,0,0,40
+Website,Manager,201-500,Pune,2.0,7,4.0,0,1,9
+LinkedIn,Intern,51-200,Hyderabad,0.0,4,13.0,0,1,47
+Cold Call,CEO,501-1000,Kolkata,0.0,5,13.0,1,1,35
+Website,Coordinator,501-1000,Delhi,4.0,1,7.0,1,0,14
+Google Ads,Head,51-200,Chennai,1.0,4,10.0,0,0,21
+LinkedIn,Founder,11-50,Pune,3.0,1,9.0,0,0,39
+Google Ads,Coordinator,51-200,,5.0,6,9.0,0,0,59
+Cold Call,Intern,51-200,Kolkata,3.0,0,12.0,0,1,59
+Website,Manager,501-1000,Chennai,2.0,7,7.0,0,1,4
+Referral,Specialist,1-10,,0.0,0,5.0,0,0,38
+Referral,Analyst,51-200,Kolkata,0.0,2,14.0,0,0,12
+Event,VP,1-10,Hyderabad,4.0,4,10.0,0,0,54
+Cold Call,Director,1000+,Hyderabad,0.0,6,8.0,1,0,18
+Referral,Coordinator,201-500,Pune,3.0,8,1.0,0,1,42
+Cold Call,Director,11-50,Kolkata,2.0,1,10.0,0,0,27
+LinkedIn,Director,11-50,Chennai,1.0,1,13.0,1,0,4
+Google Ads,,1000+,Mumbai,4.0,0,10.0,0,1,60
+LinkedIn,Director,501-1000,Delhi,3.0,5,11.0,0,1,10
+Referral,CEO,11-50,Delhi,0.0,3,4.0,0,0,51
+Google Ads,Coordinator,1000+,Pune,2.0,4,10.0,0,0,28
+Event,Manager,1-10,Delhi,1.0,7,1.0,1,0,30
+Event,Director,1-10,Bangalore,0.0,8,,0,0,12
+Referral,Analyst,201-500,,4.0,5,8.0,0,0,39
+Website,Founder,201-500,Chennai,2.0,6,11.0,0,0,21
+Referral,Specialist,201-500,Mumbai,5.0,8,2.0,0,0,55
+Event,Coordinator,1000+,Kolkata,0.0,2,12.0,0,1,29
+Google Ads,Specialist,11-50,Bangalore,4.0,7,11.0,1,0,52
+Google Ads,Coordinator,201-500,Hyderabad,1.0,1,4.0,0,1,57
+Event,Manager,1-10,Kolkata,3.0,7,8.0,0,0,33
+Referral,Specialist,201-500,Chennai,2.0,5,9.0,0,1,29
+LinkedIn,Analyst,1000+,Bangalore,4.0,1,8.0,1,0,45
+Cold Call,Head,51-200,Pune,2.0,0,1.0,0,0,39
+Website,CEO,1000+,Mumbai,2.0,6,3.0,0,1,22
+Referral,Intern,1-10,Hyderabad,4.0,1,15.0,0,1,36
+Event,Director,201-500,Hyderabad,3.0,1,11.0,0,1,21
+Referral,Intern,201-500,Kolkata,5.0,2,6.0,0,0,46
+Referral,Intern,51-200,Delhi,5.0,0,3.0,1,0,16
+LinkedIn,Analyst,51-200,Hyderabad,2.0,3,5.0,0,0,31
+LinkedIn,Intern,51-200,Mumbai,1.0,4,13.0,1,0,33
+Cold Call,VP,51-200,Mumbai,0.0,0,2.0,0,0,56
+Google Ads,Founder,1000+,Delhi,2.0,8,3.0,1,1,7
+Referral,Director,1-10,Kolkata,4.0,5,13.0,0,0,17
+Website,Head,51-200,Kolkata,3.0,7,10.0,0,1,10
+Event,Director,201-500,Chennai,1.0,5,14.0,1,0,18
+Cold Call,Manager,1-10,Pune,0.0,0,13.0,1,0,37
+LinkedIn,Founder,11-50,Chennai,1.0,2,7.0,1,0,38
+Cold Call,Founder,201-500,Bangalore,2.0,5,1.0,1,0,23
+Cold Call,Intern,51-200,Bangalore,0.0,7,7.0,0,0,1
+LinkedIn,Specialist,1-10,Chennai,3.0,1,11.0,0,0,56
+LinkedIn,VP,11-50,Chennai,3.0,3,6.0,0,0,53
+Event,Director,201-500,Pune,2.0,7,15.0,0,0,55
+Website,Manager,1000+,,1.0,4,7.0,1,0,15
+Website,Manager,1-10,Kolkata,2.0,7,13.0,0,0,57
+Referral,VP,1-10,Kolkata,2.0,2,10.0,0,0,15
+Event,Director,51-200,Bangalore,0.0,3,7.0,0,0,47
+Website,Head,501-1000,Kolkata,1.0,5,15.0,1,0,41
+Referral,Intern,501-1000,Hyderabad,0.0,5,13.0,0,0,21
+Google Ads,Coordinator,51-200,Kolkata,3.0,8,14.0,0,0,44
+Website,Analyst,201-500,Hyderabad,2.0,4,4.0,1,0,28
+Google Ads,Specialist,11-50,Hyderabad,4.0,2,11.0,0,0,53
+Google Ads,Head,1-10,Pune,5.0,1,13.0,0,0,35
+Website,Specialist,1-10,Chennai,1.0,5,12.0,0,0,6
+Website,Head,11-50,Hyderabad,1.0,0,2.0,0,0,19
+Cold Call,Director,1000+,Pune,5.0,3,8.0,0,1,29
+Cold Call,Head,1-10,Kolkata,0.0,4,7.0,1,0,42
+Cold Call,Intern,1000+,Pune,1.0,6,3.0,0,1,32
+Website,VP,1000+,Mumbai,4.0,4,8.0,0,0,35
+Referral,Manager,51-200,Hyderabad,0.0,5,10.0,0,1,19
+Cold Call,Director,201-500,,4.0,4,3.0,1,0,47
+Google Ads,Founder,11-50,Bangalore,2.0,1,9.0,0,0,48
+Cold Call,Head,1000+,Delhi,4.0,2,1.0,1,0,1
+Referral,CEO,1-10,Pune,0.0,2,5.0,0,0,24
+Cold Call,Director,51-200,Delhi,3.0,2,4.0,0,0,8
+Cold Call,VP,51-200,Pune,3.0,3,6.0,0,0,11
+Referral,Manager,11-50,Pune,2.0,6,8.0,1,0,20
+Referral,CEO,51-200,Mumbai,1.0,7,10.0,0,0,20
+Website,Analyst,501-1000,Mumbai,4.0,5,15.0,0,0,32
+LinkedIn,Specialist,11-50,Mumbai,5.0,6,5.0,1,0,29
+Cold Call,VP,1-10,Bangalore,3.0,2,3.0,0,0,31
+Referral,Founder,1000+,Delhi,4.0,0,5.0,0,0,13
+LinkedIn,Analyst,1-10,Pune,1.0,7,12.0,1,0,60
+Website,Head,1-10,Pune,0.0,5,12.0,0,0,26
+Website,Head,1-10,Kolkata,4.0,0,4.0,1,0,44
+Google Ads,VP,1-10,Kolkata,1.0,3,8.0,0,0,39
+LinkedIn,VP,51-200,Bangalore,2.0,2,13.0,0,0,34
+Event,VP,501-1000,Mumbai,3.0,7,8.0,0,0,19
+Google Ads,Analyst,51-200,,5.0,4,5.0,1,0,2
+Referral,Analyst,501-1000,Kolkata,5.0,0,6.0,1,0,10
+Google Ads,Intern,501-1000,Kolkata,1.0,6,2.0,1,0,44
+Google Ads,Manager,1-10,,4.0,6,15.0,0,0,44
+Event,Coordinator,501-1000,Pune,4.0,5,5.0,1,0,14
+Google Ads,Intern,1000+,Mumbai,2.0,7,1.0,0,0,20
+Google Ads,Specialist,1-10,Bangalore,4.0,8,7.0,0,0,5
+Google Ads,Analyst,201-500,Mumbai,2.0,1,11.0,1,1,60
+Referral,Analyst,501-1000,Delhi,4.0,2,12.0,1,0,17
+Cold Call,Founder,201-500,Pune,0.0,6,7.0,0,0,56
+Referral,Specialist,1000+,Bangalore,4.0,6,7.0,0,0,48
+Google Ads,Director,1000+,Kolkata,3.0,6,8.0,1,0,48
+Google Ads,VP,51-200,Hyderabad,1.0,3,2.0,1,0,43
+Website,Intern,1-10,Kolkata,5.0,6,,0,0,32
+Referral,Manager,1000+,Kolkata,5.0,3,10.0,0,1,45
+Referral,VP,501-1000,Hyderabad,5.0,5,8.0,0,0,38
+Google Ads,Coordinator,1-10,Hyderabad,5.0,7,15.0,0,1,4
+Referral,Head,1-10,Mumbai,3.0,1,11.0,0,0,13
+Referral,Founder,11-50,Kolkata,4.0,7,7.0,0,0,26
+Cold Call,Founder,51-200,Kolkata,3.0,4,1.0,1,0,37
+Cold Call,Coordinator,201-500,Mumbai,3.0,4,14.0,0,0,17
+Event,Specialist,501-1000,Bangalore,2.0,1,5.0,1,1,51
+Event,Intern,201-500,,,5,10.0,0,0,44
+Cold Call,CEO,1000+,Delhi,2.0,5,10.0,0,0,12
+Google Ads,Manager,201-500,Kolkata,0.0,5,10.0,0,0,3
+Website,Manager,1-10,Mumbai,1.0,6,2.0,1,0,23
+Website,Manager,501-1000,Chennai,2.0,2,2.0,1,0,42
+Cold Call,Analyst,501-1000,Chennai,2.0,5,1.0,0,1,51
+Google Ads,VP,11-50,Kolkata,4.0,1,11.0,1,0,27
+LinkedIn,Director,501-1000,Mumbai,5.0,0,11.0,0,0,10
+Google Ads,Founder,1000+,Hyderabad,3.0,1,1.0,1,0,40
+Cold Call,Manager,1-10,Chennai,4.0,1,7.0,1,1,30
+Google Ads,Specialist,1-10,Pune,4.0,8,15.0,0,0,39
+Cold Call,Specialist,201-500,Kolkata,0.0,8,15.0,1,0,35
+Google Ads,Specialist,501-1000,Pune,5.0,6,1.0,0,0,29
+Cold Call,Head,51-200,Hyderabad,0.0,3,1.0,0,0,37
+Event,CEO,51-200,Mumbai,5.0,5,12.0,0,0,23
+Cold Call,Manager,501-1000,Chennai,4.0,6,6.0,0,0,16
+Google Ads,Director,51-200,,4.0,1,8.0,0,0,46
+Cold Call,Director,11-50,,0.0,5,9.0,0,0,44
+Event,Founder,1-10,Hyderabad,1.0,7,7.0,1,0,18
+LinkedIn,Founder,51-200,Delhi,1.0,4,11.0,1,0,24
+Google Ads,Director,1-10,Hyderabad,4.0,1,11.0,1,0,20
+Event,Specialist,201-500,Delhi,0.0,1,4.0,0,0,28
+Cold Call,Manager,501-1000,Bangalore,4.0,8,2.0,0,0,30
+Event,CEO,201-500,Mumbai,5.0,1,11.0,0,0,22
+Event,Head,1-10,Delhi,3.0,0,10.0,0,0,28
+LinkedIn,CEO,501-1000,,3.0,5,1.0,0,1,50
+Event,Coordinator,51-200,Kolkata,1.0,6,14.0,0,0,51
+Event,Intern,11-50,Mumbai,2.0,1,10.0,0,0,4
+Referral,Head,1000+,,3.0,0,10.0,0,0,21
+Event,Director,501-1000,Chennai,2.0,8,5.0,0,0,25
+Event,Analyst,1-10,Mumbai,0.0,3,7.0,1,0,35
+Cold Call,Director,201-500,Mumbai,5.0,5,10.0,0,1,8
+Google Ads,Head,201-500,Chennai,5.0,7,14.0,0,0,48
+Referral,Founder,51-200,Chennai,3.0,7,11.0,0,1,23
+Referral,Founder,201-500,Hyderabad,2.0,0,2.0,0,0,17
+Cold Call,Founder,11-50,Chennai,4.0,4,5.0,0,0,32
+Google Ads,Founder,501-1000,Mumbai,5.0,0,6.0,1,0,19
+Referral,Founder,1-10,Pune,4.0,5,2.0,0,1,54
+Google Ads,Specialist,501-1000,Kolkata,0.0,0,13.0,0,0,44
+Cold Call,Director,1-10,Delhi,2.0,7,12.0,0,0,39
+Cold Call,VP,1000+,,1.0,1,8.0,1,1,25
+Website,Analyst,1-10,Pune,2.0,0,15.0,0,0,58
+Event,Specialist,1000+,,4.0,1,7.0,0,0,56
+Referral,Specialist,11-50,Delhi,5.0,6,8.0,0,0,41
+LinkedIn,Intern,201-500,Chennai,3.0,0,4.0,1,0,44
+Event,Director,51-200,Delhi,4.0,2,9.0,0,1,21
+Event,VP,201-500,,4.0,7,4.0,0,1,9
+Google Ads,Specialist,51-200,Chennai,3.0,2,1.0,1,0,12
+Cold Call,Specialist,1000+,Hyderabad,3.0,1,9.0,0,0,42
+Cold Call,Coordinator,51-200,Bangalore,3.0,7,10.0,0,0,10
+Referral,Manager,1-10,Pune,2.0,3,8.0,0,0,6
+Referral,Director,201-500,Pune,1.0,2,15.0,0,1,59
+Event,Director,201-500,Mumbai,5.0,2,13.0,1,1,29
+Event,Manager,501-1000,Kolkata,1.0,0,4.0,0,0,37
+Cold Call,Analyst,1000+,Mumbai,1.0,3,15.0,0,0,28
+Website,Intern,11-50,Delhi,2.0,0,11.0,1,0,10
+LinkedIn,Intern,201-500,Delhi,0.0,7,4.0,0,0,47
+Website,VP,51-200,Chennai,1.0,7,1.0,0,0,15
+Google Ads,CEO,201-500,Mumbai,1.0,2,11.0,0,0,60
+Referral,Intern,1-10,Delhi,1.0,4,8.0,0,0,17
+Website,Head,501-1000,,0.0,8,1.0,1,0,36
+Cold Call,Manager,51-200,Mumbai,0.0,8,15.0,0,0,39
+Event,Intern,1-10,Hyderabad,5.0,7,13.0,0,0,26
+Website,CEO,501-1000,Chennai,3.0,5,9.0,1,0,26
+Event,Director,11-50,Bangalore,5.0,4,5.0,0,1,49
+Referral,Coordinator,1-10,Delhi,3.0,2,14.0,0,0,51
+Event,Head,11-50,Delhi,1.0,1,5.0,0,0,12
+LinkedIn,VP,501-1000,Delhi,2.0,4,6.0,1,1,10
+Cold Call,Director,1000+,Pune,3.0,4,5.0,0,0,49
+LinkedIn,Manager,501-1000,Bangalore,2.0,5,9.0,0,0,42
+Google Ads,Coordinator,501-1000,Bangalore,1.0,4,14.0,0,0,45
+Website,Director,201-500,Hyderabad,5.0,3,3.0,1,0,21
+Event,Coordinator,501-1000,Pune,0.0,4,3.0,1,0,28
+Google Ads,VP,501-1000,Bangalore,2.0,8,8.0,0,0,17
+Referral,Analyst,11-50,Delhi,0.0,4,9.0,0,0,31
+Event,Head,11-50,,1.0,8,2.0,0,1,53
+Cold Call,VP,1-10,Delhi,0.0,4,10.0,0,0,22
+Website,Manager,1000+,Kolkata,4.0,3,13.0,0,0,5
+Event,VP,11-50,,2.0,6,10.0,0,1,5
+Website,Intern,51-200,Hyderabad,3.0,2,14.0,0,0,49
+Google Ads,CEO,1-10,Delhi,3.0,6,10.0,0,0,10
+Referral,VP,501-1000,Bangalore,5.0,2,15.0,1,0,58
+LinkedIn,Director,201-500,Chennai,4.0,2,7.0,0,1,55
+LinkedIn,Head,501-1000,Hyderabad,4.0,3,15.0,1,0,8
+LinkedIn,Head,501-1000,Bangalore,5.0,8,6.0,1,0,43
+LinkedIn,Coordinator,1000+,,0.0,1,10.0,0,0,13
+LinkedIn,Manager,501-1000,Bangalore,3.0,0,14.0,0,0,15
+Event,Director,51-200,Chennai,4.0,5,8.0,0,0,33
+Referral,Head,501-1000,Delhi,2.0,4,5.0,1,0,29
+LinkedIn,Head,51-200,Delhi,4.0,6,9.0,1,1,17
+Google Ads,Coordinator,1000+,Chennai,3.0,7,6.0,0,0,56
+Cold Call,Coordinator,11-50,Hyderabad,3.0,1,12.0,0,0,47
+Event,VP,501-1000,,2.0,4,3.0,1,0,14
+Referral,Head,11-50,Bangalore,2.0,8,13.0,1,1,46
+Event,Head,11-50,Chennai,2.0,6,5.0,1,1,55
+Google Ads,Intern,1000+,Bangalore,1.0,7,10.0,0,0,2
+Cold Call,Founder,1000+,Hyderabad,2.0,7,5.0,0,0,3
+Google Ads,Specialist,501-1000,Mumbai,3.0,6,7.0,1,1,52
+Google Ads,Coordinator,51-200,Pune,,8,7.0,1,0,3
+Referral,Analyst,201-500,Pune,1.0,4,5.0,1,0,53
+Google Ads,CEO,51-200,Mumbai,2.0,0,5.0,1,0,9
+Google Ads,Founder,51-200,Chennai,2.0,3,10.0,1,0,17
+Referral,VP,11-50,Mumbai,4.0,6,9.0,1,0,9
+Referral,VP,11-50,Chennai,3.0,1,11.0,1,0,22
+Referral,Director,1-10,Hyderabad,0.0,4,14.0,0,0,5
+Referral,Analyst,1000+,Bangalore,0.0,0,2.0,0,0,52
+Website,Founder,51-200,Kolkata,2.0,5,8.0,0,0,20
+Referral,Manager,1000+,Kolkata,4.0,1,15.0,0,0,13
+Website,Analyst,1000+,,1.0,7,10.0,0,0,27
+Google Ads,Intern,1-10,Kolkata,5.0,3,13.0,1,0,28
+Google Ads,Head,501-1000,Mumbai,0.0,2,2.0,1,0,27
+Google Ads,Manager,501-1000,Hyderabad,3.0,1,14.0,0,1,36
+Event,Director,51-200,Mumbai,0.0,1,3.0,0,0,60
+Event,Analyst,501-1000,Hyderabad,0.0,7,8.0,0,0,56
+Event,Intern,501-1000,Bangalore,0.0,1,7.0,0,0,49
+Event,Director,51-200,Delhi,1.0,4,11.0,0,0,27
+LinkedIn,Head,501-1000,Mumbai,2.0,4,9.0,0,0,3
+Event,Analyst,501-1000,,0.0,7,7.0,0,1,55
+LinkedIn,VP,201-500,Bangalore,0.0,8,13.0,0,0,56
+Event,VP,201-500,Kolkata,0.0,0,12.0,0,0,20
+Event,Analyst,201-500,Mumbai,4.0,0,7.0,0,0,52
+Website,Analyst,1000+,Delhi,5.0,5,5.0,1,0,60
+Event,Head,501-1000,Chennai,3.0,4,5.0,1,0,1
+Event,VP,1-10,Chennai,3.0,3,8.0,0,0,20
+Referral,Specialist,201-500,Chennai,3.0,6,1.0,0,0,26
+Referral,Director,501-1000,Delhi,4.0,8,4.0,0,0,43
+Referral,Intern,51-200,Kolkata,1.0,4,5.0,0,0,47
+Cold Call,Specialist,501-1000,Chennai,3.0,0,9.0,0,0,17
+Cold Call,Analyst,51-200,Mumbai,1.0,8,1.0,1,0,25
+LinkedIn,Founder,501-1000,Mumbai,1.0,4,8.0,0,0,32
+Website,Analyst,501-1000,Kolkata,4.0,7,6.0,0,1,34
+Cold Call,Intern,1-10,Mumbai,0.0,5,12.0,1,1,54
+LinkedIn,Intern,201-500,Hyderabad,3.0,5,14.0,0,0,20
+LinkedIn,CEO,201-500,Pune,5.0,8,2.0,0,0,16
+Cold Call,VP,501-1000,,,8,10.0,0,0,32
+Website,Head,11-50,Mumbai,5.0,1,13.0,1,0,36
+Event,Director,501-1000,Mumbai,5.0,0,1.0,0,0,9
+Event,VP,51-200,Hyderabad,0.0,0,3.0,0,0,11
+Google Ads,CEO,201-500,Bangalore,5.0,3,9.0,1,0,18
+Event,Analyst,1000+,Hyderabad,1.0,2,14.0,1,0,46
+Google Ads,Director,1-10,Hyderabad,3.0,8,12.0,0,1,14
+Google Ads,Coordinator,11-50,Mumbai,3.0,7,9.0,0,0,46
+Referral,Coordinator,51-200,Kolkata,1.0,6,2.0,1,1,3
+Website,CEO,1000+,Delhi,1.0,0,1.0,0,0,18
+Cold Call,Head,51-200,Delhi,3.0,5,11.0,1,0,50
+Referral,Founder,11-50,Delhi,1.0,1,15.0,0,0,52
+Google Ads,VP,501-1000,Bangalore,4.0,2,13.0,0,0,4
+Website,Coordinator,1-10,Kolkata,0.0,4,4.0,0,0,17
+Google Ads,Intern,11-50,Pune,0.0,8,12.0,0,0,44
+Event,Head,201-500,Pune,0.0,6,3.0,0,0,37
+Event,Founder,1-10,Chennai,1.0,6,13.0,1,1,7
+Referral,Specialist,1-10,Bangalore,4.0,7,2.0,0,0,25
+LinkedIn,Coordinator,51-200,Pune,4.0,6,15.0,1,1,28
+Cold Call,Coordinator,11-50,,2.0,5,13.0,1,0,2
+Website,Analyst,201-500,Bangalore,2.0,1,11.0,0,0,30
+Google Ads,Analyst,1-10,Bangalore,5.0,6,1.0,0,0,7
+Event,Head,201-500,Kolkata,3.0,6,15.0,0,0,43
+Referral,Analyst,11-50,,1.0,3,12.0,0,0,17
+Cold Call,Specialist,501-1000,Pune,3.0,7,10.0,1,0,33
+Cold Call,Founder,201-500,Bangalore,1.0,6,6.0,1,0,14
+Website,Intern,1000+,,2.0,1,15.0,0,0,9
+Cold Call,Specialist,51-200,Mumbai,4.0,7,14.0,0,0,21
+Website,Manager,11-50,Mumbai,3.0,6,1.0,1,0,30
+LinkedIn,CEO,501-1000,Kolkata,3.0,2,13.0,0,0,1
+Cold Call,VP,201-500,Delhi,3.0,7,13.0,1,0,33
+Google Ads,Specialist,11-50,Delhi,2.0,2,12.0,1,0,7
+Event,Analyst,1-10,Kolkata,1.0,5,14.0,0,0,38
+Website,VP,11-50,Delhi,5.0,3,12.0,1,0,28
+Google Ads,Intern,501-1000,Chennai,0.0,0,14.0,0,0,60

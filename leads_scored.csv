@@ -1,0 +1,498 @@
+LeadSource,JobTitle,CompanySize,City,SeniorityScore,EngagementScore,RecencyScore,FitScore,TotalScore,Priority
+Cold Call,CEO,501-1000,Pune,10,49,8,4,71,Hot
+Referral,VP,1-10,Chennai,9,46,6,7,68,Hot
+Cold Call,VP,201-500,Unknown,9,45,8,5,67,Hot
+LinkedIn,Founder,1000+,Pune,10,44,6,5,65,Hot
+Google Ads,Coordinator,1-10,Hyderabad,3,50,8,4,65,Hot
+LinkedIn,Coordinator,51-200,Pune,3,50,3,8,64,Hot
+Website,CEO,51-200,Bangalore,10,39,6,9,64,Hot
+Referral,Founder,51-200,Chennai,10,40,3,10,63,Hot
+Google Ads,CEO,1-10,Delhi,10,46,3,4,63,Hot
+Referral,Head,11-50,Bangalore,7,46,1,8,62,Hot
+LinkedIn,Head,51-200,Delhi,7,44,3,8,62,Hot
+Google Ads,CEO,201-500,Pune,10,38,8,6,62,Hot
+Google Ads,CEO,1-10,Kolkata,10,47,1,4,62,Hot
+Google Ads,VP,1-10,Mumbai,9,41,8,4,62,Hot
+Event,Founder,1-10,Chennai,10,39,8,5,62,Hot
+Website,Director,11-50,Hyderabad,8,46,1,7,62,Hot
+Event,Director,201-500,Mumbai,8,43,3,7,61,Hot
+Referral,VP,11-50,Mumbai,9,38,6,8,61,Hot
+Referral,Head,1-10,Hyderabad,7,46,1,7,61,Hot
+Google Ads,Director,1-10,Hyderabad,8,43,6,4,61,Hot
+Website,Head,51-200,Kolkata,7,39,6,9,61,Hot
+Cold Call,Director,11-50,Mumbai,8,47,1,4,60,Hot
+Cold Call,Director,201-500,Mumbai,8,41,6,5,60,Hot
+LinkedIn,VP,201-500,Hyderabad,9,43,1,7,60,Hot
+Referral,VP,501-1000,Delhi,9,42,1,8,60,Hot
+Cold Call,Analyst,51-200,Bangalore,4,47,3,6,60,Hot
+Event,VP,501-1000,Mumbai,9,43,1,6,59,Hot
+Google Ads,Founder,1000+,Delhi,10,36,8,4,58,Hot
+Event,CEO,51-200,Mumbai,10,37,3,8,58,Hot
+Google Ads,Founder,1-10,Hyderabad,10,41,3,4,58,Hot
+Event,VP,201-500,Unknown,9,36,6,7,58,Hot
+Referral,VP,501-1000,Bangalore,9,39,1,8,57,Hot
+Google Ads,VP,501-1000,Pune,9,40,3,5,57,Hot
+Cold Call,Founder,201-500,Delhi,10,41,1,5,57,Hot
+Website,VP,11-50,Delhi,9,38,3,7,57,Hot
+Referral,Head,51-200,Kolkata,7,34,6,10,57,Hot
+Event,VP,11-50,Unknown,9,34,8,6,57,Hot
+Event,CEO,1-10,Delhi,10,41,1,5,57,Hot
+Google Ads,Head,201-500,Chennai,7,43,1,6,57,Hot
+LinkedIn,Head,501-1000,Hyderabad,7,38,6,6,57,Hot
+Event,Director,1-10,Chennai,8,41,3,5,57,Hot
+LinkedIn,Head,501-1000,Bangalore,7,42,1,6,56,Hot
+LinkedIn,Director,501-1000,Delhi,8,36,6,6,56,Hot
+Cold Call,VP,201-500,Delhi,9,41,1,5,56,Hot
+LinkedIn,Head,1-10,Delhi,7,36,8,5,56,Hot
+Referral,VP,11-50,Unknown,9,30,8,8,55,Hot
+LinkedIn,VP,51-200,Kolkata,9,35,3,8,55,Hot
+Referral,Coordinator,11-50,Bangalore,3,43,1,8,55,Hot
+Google Ads,Head,201-500,Unknown,7,41,1,6,55,Hot
+Cold Call,Manager,201-500,Mumbai,6,38,6,5,55,Hot
+LinkedIn,Manager,501-1000,Unknown,6,35,8,6,55,Hot
+LinkedIn,Manager,501-1000,Hyderabad,6,39,3,6,54,Hot
+Event,Head,51-200,Delhi,7,36,3,8,54,Hot
+Website,Manager,501-1000,Chennai,6,33,8,7,54,Hot
+LinkedIn,CEO,11-50,Mumbai,10,32,6,6,54,Hot
+Event,Director,11-50,Pune,8,37,3,6,54,Hot
+Referral,Founder,11-50,Kolkata,10,33,3,8,54,Hot
+Website,VP,11-50,Pune,9,35,3,7,54,Hot
+Google Ads,CEO,201-500,Bangalore,10,35,3,6,54,Hot
+Google Ads,Manager,1000+,Mumbai,6,35,8,4,53,Hot
+Referral,Founder,1000+,Pune,10,35,1,7,53,Hot
+Referral,Director,1-10,Kolkata,8,35,3,7,53,Hot
+LinkedIn,CEO,201-500,Pune,10,33,3,7,53,Hot
+Website,CEO,501-1000,Chennai,10,33,3,7,53,Hot
+Referral,Manager,11-50,Unknown,6,33,6,8,53,Hot
+Google Ads,Analyst,51-200,Unknown,4,33,8,7,52,Hot
+LinkedIn,Director,501-1000,Bangalore,8,30,8,6,52,Hot
+LinkedIn,Analyst,501-1000,Chennai,4,41,1,6,52,Hot
+Event,VP,11-50,Bangalore,9,31,6,6,52,Hot
+Referral,Director,201-500,Delhi,8,34,1,9,52,Hot
+LinkedIn,Coordinator,51-200,Hyderabad,3,40,1,8,52,Hot
+Google Ads,Coordinator,1000+,Unknown,3,37,8,4,52,Hot
+Website,Intern,51-200,Chennai,1,39,3,9,52,Hot
+Cold Call,Specialist,51-200,Mumbai,3,40,3,6,52,Hot
+Referral,Manager,201-500,Bangalore,6,29,8,9,52,Hot
+LinkedIn,VP,501-1000,Delhi,9,31,6,6,52,Hot
+Event,Intern,1-10,Hyderabad,1,42,3,5,51,Hot
+Google Ads,CEO,1-10,Delhi,10,31,6,4,51,Hot
+Referral,Intern,51-200,Mumbai,1,39,1,10,51,Hot
+Google Ads,VP,501-1000,Bangalore,9,29,8,5,51,Hot
+Referral,Director,1000+,Chennai,8,33,3,7,51,Hot
+Website,Manager,1000+,Kolkata,6,31,8,6,51,Hot
+Event,Director,201-500,Pune,8,35,1,7,51,Hot
+Google Ads,Specialist,11-50,Bangalore,3,42,1,5,51,Hot
+Referral,VP,501-1000,Hyderabad,9,33,1,8,51,Hot
+Referral,Manager,1000+,Kolkata,6,37,1,7,51,Hot
+Google Ads,Specialist,1-10,Pune,3,43,1,4,51,Hot
+Event,Head,201-500,Kolkata,7,36,1,7,51,Hot
+Website,Director,201-500,Pune,8,33,1,8,50,Hot
+Website,Analyst,501-1000,Kolkata,4,38,1,7,50,Hot
+LinkedIn,Manager,11-50,Bangalore,6,37,1,6,50,Hot
+Website,Founder,1-10,Chennai,10,33,1,6,50,Hot
+Event,Director,51-200,Delhi,8,31,3,8,50,Hot
+Website,Head,11-50,Mumbai,7,35,1,7,50,Hot
+Website,Founder,201-500,Chennai,10,29,3,8,50,Hot
+Event,Director,201-500,Chennai,8,32,3,7,50,Hot
+Cold Call,VP,1-10,Kolkata,9,37,1,3,50,Hot
+Cold Call,Coordinator,51-200,Unknown,3,40,1,6,50,Hot
+Google Ads,Specialist,1-10,Bangalore,3,35,8,4,50,Hot
+Google Ads,Manager,1-10,Unknown,6,39,1,4,50,Hot
+Referral,VP,501-1000,Kolkata,9,32,1,8,50,Hot
+Referral,CEO,51-200,Mumbai,10,27,3,10,50,Hot
+LinkedIn,CEO,501-1000,Kolkata,10,26,8,6,50,Hot
+Website,Director,501-1000,Pune,8,32,3,7,50,Hot
+Google Ads,Coordinator,51-200,Kolkata,3,39,1,7,50,Hot
+Event,Coordinator,501-1000,Kolkata,3,33,8,6,50,Hot
+Website,Manager,201-500,Pune,6,30,6,8,50,Hot
+Cold Call,Coordinator,11-50,Unknown,3,34,8,4,49,Hot
+Event,Founder,501-1000,Kolkata,10,32,1,6,49,Hot
+Cold Call,CEO,501-1000,Kolkata,10,34,1,4,49,Hot
+Cold Call,Director,1000+,Pune,8,35,3,3,49,Hot
+Event,VP,501-1000,Mumbai,9,31,3,6,49,Hot
+LinkedIn,Specialist,11-50,Mumbai,3,37,3,6,49,Hot
+Cold Call,Head,51-200,Delhi,7,35,1,6,49,Hot
+Google Ads,Head,11-50,Unknown,7,34,3,5,49,Hot
+Referral,Coordinator,51-200,Kolkata,3,28,8,10,49,Hot
+Referral,Director,501-1000,Delhi,8,32,1,8,49,Hot
+Event,Director,11-50,Bangalore,8,34,1,6,49,Hot
+Website,Analyst,501-1000,Mumbai,4,37,1,7,49,Hot
+Referral,Head,51-200,Chennai,7,30,1,10,48,Hot
+Referral,Analyst,501-1000,Delhi,4,33,3,8,48,Hot
+LinkedIn,Head,11-50,Hyderabad,7,34,1,6,48,Hot
+Google Ads,VP,1000+,Pune,9,27,8,4,48,Hot
+LinkedIn,Director,1000+,Mumbai,8,34,1,5,48,Hot
+Website,Head,501-1000,Kolkata,7,33,1,7,48,Hot
+Referral,Manager,11-50,Pune,6,31,3,8,48,Hot
+Website,Founder,1000+,Unknown,10,31,1,6,48,Hot
+Event,Head,11-50,Chennai,7,34,1,6,48,Hot
+Website,Director,201-500,Hyderabad,8,29,3,8,48,Hot
+LinkedIn,Founder,51-200,Delhi,10,27,3,8,48,Hot
+Event,CEO,201-500,Mumbai,10,28,3,7,48,Hot
+Referral,Founder,51-200,Pune,10,27,1,10,48,Hot
+Cold Call,Coordinator,51-200,Bangalore,3,33,6,6,48,Hot
+Referral,Founder,1-10,Pune,10,30,1,7,48,Hot
+Google Ads,Specialist,501-1000,Mumbai,3,39,1,5,48,Hot
+Event,Head,501-1000,Chennai,7,27,8,6,48,Hot
+Referral,Specialist,51-200,Unknown,3,27,8,10,48,Hot
+Referral,Manager,1000+,Kolkata,6,29,6,7,48,Hot
+Google Ads,Intern,1-10,Kolkata,1,39,3,4,47,Hot
+Referral,VP,11-50,Chennai,9,27,3,8,47,Hot
+Google Ads,Founder,51-200,Chennai,10,27,3,7,47,Hot
+Event,Coordinator,51-200,Chennai,3,35,1,8,47,Hot
+Cold Call,Head,51-200,Delhi,7,33,1,6,47,Hot
+LinkedIn,Manager,501-1000,Mumbai,6,34,1,6,47,Hot
+Cold Call,Founder,201-500,Bangalore,10,26,6,5,47,Hot
+Cold Call,VP,11-50,Mumbai,9,33,1,4,47,Hot
+Event,Founder,1-10,Hyderabad,10,29,3,5,47,Hot
+LinkedIn,VP,1000+,Chennai,9,25,8,5,47,Hot
+Google Ads,Director,1000+,Kolkata,8,34,1,4,47,Hot
+Website,Founder,11-50,Unknown,10,22,8,7,47,Hot
+Website,Coordinator,501-1000,Pune,3,31,6,7,47,Hot
+Referral,Intern,51-200,Chennai,1,35,1,10,47,Hot
+Google Ads,CEO,201-500,Kolkata,10,28,3,6,47,Hot
+Google Ads,VP,11-50,Kolkata,9,30,3,5,47,Hot
+Event,Coordinator,501-1000,Pune,3,32,6,6,47,Hot
+Event,Head,501-1000,Mumbai,7,33,1,6,47,Hot
+Referral,Intern,11-50,Mumbai,1,30,8,8,47,Hot
+Google Ads,Coordinator,51-200,Unknown,3,36,1,7,47,Hot
+Referral,Specialist,11-50,Delhi,3,35,1,8,47,Hot
+Google Ads,VP,501-1000,Bangalore,9,30,3,5,47,Hot
+Event,Director,51-200,Chennai,8,30,1,8,47,Hot
+LinkedIn,VP,201-500,Bangalore,9,29,1,7,46,Hot
+Website,CEO,1000+,Mumbai,10,27,3,6,46,Hot
+Cold Call,Specialist,501-1000,Pune,3,38,1,4,46,Hot
+Referral,Specialist,201-500,Mumbai,3,33,1,9,46,Hot
+Referral,Specialist,201-500,Chennai,3,31,3,9,46,Hot
+Event,Director,201-500,Hyderabad,8,28,3,7,46,Hot
+Website,Head,1000+,Mumbai,7,32,1,6,46,Hot
+Cold Call,Founder,1000+,Hyderabad,10,25,8,3,46,Hot
+Referral,Director,201-500,Pune,8,28,1,9,46,Hot
+Google Ads,Coordinator,51-200,Pune,3,28,8,7,46,Hot
+Website,Founder,51-200,Kolkata,10,24,3,9,46,Hot
+Website,Analyst,1000+,Delhi,4,35,1,6,46,Hot
+Website,Specialist,11-50,Unknown,3,28,8,7,46,Hot
+Website,Manager,1-10,Kolkata,6,33,1,6,46,Hot
+LinkedIn,Director,501-1000,Mumbai,8,26,6,6,46,Hot
+Google Ads,VP,201-500,Pune,9,29,1,6,45,Hot
+Event,Coordinator,1-10,Unknown,3,36,1,5,45,Hot
+Google Ads,Head,201-500,Unknown,7,31,1,6,45,Hot
+LinkedIn,Director,201-500,Chennai,8,29,1,7,45,Hot
+Referral,VP,11-50,Hyderabad,9,25,3,8,45,Hot
+Referral,Director,1-10,Hyderabad,8,22,8,7,45,Hot
+LinkedIn,Intern,1000+,Hyderabad,1,36,3,5,45,Hot
+Website,Manager,1-10,Chennai,6,30,3,6,45,Hot
+Event,Specialist,501-1000,Hyderabad,3,35,1,6,45,Hot
+Event,VP,1-10,Hyderabad,9,30,1,5,45,Hot
+Cold Call,Specialist,201-500,Kolkata,3,36,1,5,45,Hot
+Cold Call,CEO,1000+,Delhi,10,26,6,3,45,Hot
+LinkedIn,Analyst,1000+,Chennai,4,35,1,5,45,Hot
+Google Ads,Director,1-10,Hyderabad,8,30,3,4,45,Hot
+Referral,Coordinator,201-500,Pune,3,32,1,9,45,Hot
+Referral,Manager,51-200,Hyderabad,6,26,3,10,45,Hot
+LinkedIn,Director,11-50,Chennai,8,23,8,6,45,Hot
+Cold Call,Director,1-10,Delhi,8,32,1,3,44,Hot
+Google Ads,Analyst,1-10,Bangalore,4,28,8,4,44,Hot
+Referral,Analyst,201-500,Unknown,4,30,1,9,44,Hot
+Referral,Intern,1-10,Hyderabad,1,35,1,7,44,Hot
+Referral,Analyst,501-1000,Kolkata,4,26,6,8,44,Hot
+Website,VP,1000+,Mumbai,9,28,1,6,44,Hot
+LinkedIn,Analyst,1-10,Pune,4,34,1,5,44,Hot
+LinkedIn,Head,501-1000,Mumbai,7,23,8,6,44,Hot
+Cold Call,Manager,1-10,Chennai,6,32,3,3,44,Hot
+Cold Call,Manager,51-200,Mumbai,6,31,1,6,44,Hot
+Google Ads,Founder,501-1000,Mumbai,10,26,3,5,44,Hot
+Event,Director,501-1000,Chennai,8,27,3,6,44,Hot
+Event,,201-500,Bangalore,2,27,8,7,44,Hot
+Referral,Manager,1000+,Unknown,6,28,3,7,44,Hot
+LinkedIn,Intern,201-500,Hyderabad,1,33,3,7,44,Hot
+Website,Director,1-10,Pune,8,23,6,6,43,Hot
+Google Ads,Manager,501-1000,Hyderabad,6,31,1,5,43,Hot
+Cold Call,Manager,501-1000,Bangalore,6,30,3,4,43,Hot
+LinkedIn,CEO,501-1000,Unknown,10,26,1,6,43,Hot
+Referral,Manager,1-10,Unknown,6,29,1,7,43,Hot
+Event,Director,201-500,Hyderabad,8,27,1,7,43,Hot
+LinkedIn,Specialist,11-50,Delhi,3,33,1,6,43,Hot
+Event,VP,501-1000,Unknown,9,22,6,6,43,Hot
+Cold Call,Manager,501-1000,Chennai,6,30,3,4,43,Hot
+Google Ads,Manager,501-1000,Chennai,6,26,6,5,43,Hot
+Cold Call,Founder,11-50,Delhi,10,28,1,4,43,Hot
+Event,Manager,1-10,Bangalore,6,26,6,5,43,Hot
+Website,Manager,51-200,Unknown,6,25,3,9,43,Hot
+Website,VP,1-10,Chennai,9,22,6,6,43,Hot
+Event,Manager,1-10,Kolkata,6,31,1,5,43,Hot
+Website,Manager,11-50,Mumbai,6,27,3,7,43,Hot
+Website,Founder,11-50,Bangalore,10,25,1,7,43,Hot
+Google Ads,Specialist,11-50,Delhi,3,27,8,5,43,Hot
+Google Ads,CEO,201-500,Delhi,10,25,1,6,42,Hot
+Event,Coordinator,1000+,Pune,3,31,3,5,42,Hot
+Website,Coordinator,501-1000,Delhi,3,26,6,7,42,Hot
+Event,Director,1-10,Pune,8,28,1,5,42,Hot
+Website,Director,1-10,Unknown,8,27,1,6,42,Hot
+Referral,Head,501-1000,Delhi,7,24,3,8,42,Hot
+Cold Call,VP,51-200,Pune,9,21,6,6,42,Hot
+Cold Call,Director,201-500,Unknown,8,28,1,5,42,Hot
+Google Ads,Head,1-10,Pune,7,30,1,4,42,Hot
+Referral,CEO,51-200,Hyderabad,10,21,1,10,42,Hot
+Event,Analyst,1000+,Unknown,4,32,1,5,42,Hot
+Referral,Specialist,1000+,Bangalore,3,31,1,7,42,Hot
+Referral,Head,1-10,Mumbai,7,22,6,7,42,Hot
+Cold Call,Coordinator,201-500,Mumbai,3,31,3,5,42,Hot
+Website,Specialist,1-10,Chennai,3,25,8,6,42,Hot
+Event,Coordinator,51-200,Kolkata,3,29,1,8,41,Hot
+Referral,Manager,1-10,Pune,6,20,8,7,41,Hot
+Event,Head,11-50,Unknown,7,27,1,6,41,Hot
+Cold Call,Head,51-200,Unknown,7,27,1,6,41,Hot
+Referral,Specialist,1-10,Bangalore,3,28,3,7,41,Hot
+Event,Director,51-200,Delhi,8,22,3,8,41,Hot
+Google Ads,Coordinator,11-50,Mumbai,3,32,1,5,41,Hot
+Referral,VP,1000+,Pune,9,22,3,7,41,Hot
+Cold Call,Intern,11-50,Hyderabad,1,33,3,4,41,Hot
+Google Ads,Analyst,201-500,Mumbai,4,30,1,6,41,Hot
+LinkedIn,VP,51-200,Bangalore,9,23,1,8,41,Hot
+Cold Call,VP,11-50,Pune,9,22,6,4,41,Hot
+Google Ads,Analyst,11-50,Pune,4,29,3,5,41,Hot
+Google Ads,Coordinator,501-1000,Mumbai,3,32,1,5,41,Hot
+Referral,Director,51-200,Bangalore,8,22,1,10,41,Hot
+Cold Call,VP,501-1000,Unknown,9,26,1,4,40,Hot
+LinkedIn,CEO,1-10,Pune,10,22,3,5,40,Hot
+Cold Call,Founder,201-500,Bangalore,10,22,3,5,40,Hot
+Cold Call,Founder,51-200,Kolkata,10,23,1,6,40,Hot
+Website,Manager,501-1000,Delhi,6,24,3,7,40,Hot
+Event,Specialist,1000+,Delhi,3,31,1,5,40,Hot
+Google Ads,Manager,201-500,Kolkata,6,20,8,6,40,Hot
+Referral,Founder,1000+,Delhi,10,17,6,7,40,Hot
+Cold Call,Head,1000+,Delhi,7,22,8,3,40,Hot
+LinkedIn,Director,51-200,Hyderabad,8,23,1,8,40,Hot
+Google Ads,Intern,1000+,Bangalore,1,27,8,4,40,Hot
+Event,VP,1-10,Chennai,9,23,3,5,40,Hot
+Website,Analyst,1000+,Unknown,4,27,3,6,40,Hot
+LinkedIn,CEO,11-50,Unknown,10,23,1,6,40,Hot
+Google Ads,Manager,11-50,Delhi,6,23,6,5,40,Hot
+Cold Call,Founder,11-50,Chennai,10,25,1,4,40,Hot
+Referral,Analyst,501-1000,Kolkata,4,24,3,8,39,Warm
+Website,Manager,1-10,Kolkata,6,24,3,6,39,Warm
+Event,Founder,51-200,Hyderabad,10,15,6,8,39,Warm
+LinkedIn,Intern,51-200,Mumbai,1,29,1,8,39,Warm
+Cold Call,VP,1000+,Unknown,9,24,3,3,39,Warm
+Google Ads,Specialist,501-1000,Pune,3,28,3,5,39,Warm
+Event,Director,1-10,Hyderabad,8,23,3,5,39,Warm
+Google Ads,CEO,51-200,Mumbai,10,16,6,7,39,Warm
+Cold Call,CEO,1000+,Pune,10,23,3,3,39,Warm
+Referral,Coordinator,11-50,Pune,3,27,1,8,39,Warm
+Google Ads,Founder,1000+,Bangalore,10,22,3,4,39,Warm
+Cold Call,Director,1000+,Hyderabad,8,25,3,3,39,Warm
+Cold Call,CEO,1-10,Hyderabad,10,18,8,3,39,Warm
+Event,Specialist,11-50,Bangalore,3,27,3,6,39,Warm
+Referral,VP,1-10,Kolkata,9,20,3,7,39,Warm
+Referral,Founder,11-50,Delhi,10,20,1,8,39,Warm
+Google Ads,Manager,51-200,Delhi,6,23,3,7,39,Warm
+Referral,Intern,1000+,Unknown,1,30,1,7,39,Warm
+Cold Call,Intern,11-50,Delhi,1,31,3,4,39,Warm
+Website,VP,51-200,Chennai,9,18,3,9,39,Warm
+Event,Analyst,501-1000,Pune,4,23,6,6,39,Warm
+Event,Coordinator,51-200,Unknown,3,20,8,8,39,Warm
+Website,Head,1-10,Pune,7,22,3,6,38,Warm
+Website,Coordinator,11-50,Kolkata,3,25,3,7,38,Warm
+Cold Call,Intern,1-10,Mumbai,1,33,1,3,38,Warm
+Website,Analyst,201-500,Hyderabad,4,23,3,8,38,Warm
+Cold Call,Analyst,51-200,Mumbai,4,25,3,6,38,Warm
+Referral,Analyst,51-200,Kolkata,4,18,6,10,38,Warm
+Google Ads,Head,51-200,Chennai,7,21,3,7,38,Warm
+Website,Manager,1000+,Unknown,6,23,3,6,38,Warm
+Referral,Intern,51-200,Delhi,1,24,3,10,38,Warm
+Website,Founder,11-50,Delhi,10,20,1,7,38,Warm
+Referral,Coordinator,501-1000,Delhi,3,21,6,8,38,Warm
+Event,Founder,201-500,Kolkata,10,20,1,7,38,Warm
+Website,Founder,1-10,Kolkata,10,21,1,6,38,Warm
+Google Ads,Director,51-200,Unknown,8,22,1,7,38,Warm
+LinkedIn,Manager,1-10,Delhi,6,24,3,5,38,Warm
+LinkedIn,Manager,501-1000,Bangalore,6,25,1,6,38,Warm
+Website,Intern,51-200,Hyderabad,1,27,1,9,38,Warm
+Referral,Coordinator,1-10,Delhi,3,27,1,7,38,Warm
+LinkedIn,Manager,501-1000,Bangalore,6,23,3,6,38,Warm
+Event,CEO,501-1000,Hyderabad,10,21,1,6,38,Warm
+Cold Call,Intern,11-50,Unknown,1,27,6,4,38,Warm
+Event,Analyst,501-1000,Unknown,4,27,1,6,38,Warm
+Cold Call,Manager,11-50,Pune,6,26,1,4,37,Warm
+Referral,Analyst,201-500,Chennai,4,21,3,9,37,Warm
+Website,Coordinator,1000+,Unknown,3,27,1,6,37,Warm
+Referral,Intern,51-200,Delhi,1,23,3,10,37,Warm
+LinkedIn,Analyst,1000+,Bangalore,4,27,1,5,37,Warm
+Event,Manager,1-10,Delhi,6,23,3,5,37,Warm
+Event,Analyst,1-10,Kolkata,4,27,1,5,37,Warm
+LinkedIn,VP,11-50,Chennai,9,21,1,6,37,Warm
+LinkedIn,Director,201-500,Chennai,8,21,1,7,37,Warm
+Website,Intern,1-10,Delhi,1,29,1,6,37,Warm
+Cold Call,Director,51-200,Delhi,8,17,6,6,37,Warm
+Google Ads,Specialist,11-50,Unknown,3,23,6,5,37,Warm
+LinkedIn,Founder,11-50,Pune,10,20,1,6,37,Warm
+LinkedIn,CEO,11-50,Unknown,10,20,1,6,37,Warm
+Website,Manager,1-10,Mumbai,6,22,3,6,37,Warm
+Website,Head,501-1000,Unknown,7,22,1,7,37,Warm
+Referral,Specialist,201-500,Chennai,3,22,3,9,37,Warm
+Cold Call,Coordinator,11-50,Hyderabad,3,29,1,4,37,Warm
+LinkedIn,Intern,51-200,Hyderabad,1,27,1,8,37,Warm
+Google Ads,Coordinator,1000+,Chennai,3,29,1,4,37,Warm
+Referral,Head,1000+,Unknown,7,19,3,7,36,Warm
+Website,Coordinator,1-10,Delhi,3,26,1,6,36,Warm
+Event,Manager,501-1000,Bangalore,6,23,1,6,36,Warm
+Google Ads,Director,51-200,Hyderabad,8,20,1,7,36,Warm
+LinkedIn,Founder,11-50,Chennai,10,19,1,6,36,Warm
+Referral,Intern,201-500,Kolkata,1,25,1,9,36,Warm
+Event,Director,501-1000,Mumbai,8,16,6,6,36,Warm
+Event,Analyst,1000+,Hyderabad,4,26,1,5,36,Warm
+Event,Coordinator,51-200,Hyderabad,3,24,1,8,36,Warm
+Website,Intern,11-50,Delhi,1,22,6,7,36,Warm
+Cold Call,Founder,51-200,Pune,10,19,1,6,36,Warm
+Google Ads,Specialist,11-50,Hyderabad,3,27,1,5,36,Warm
+LinkedIn,Founder,501-1000,Mumbai,10,19,1,6,36,Warm
+LinkedIn,Intern,201-500,Hyderabad,1,25,3,7,36,Warm
+Cold Call,Intern,51-200,Bangalore,1,21,8,6,36,Warm
+Website,Intern,1000+,Unknown,1,23,6,6,36,Warm
+Referral,Analyst,11-50,Unknown,4,21,3,8,36,Warm
+Referral,Intern,501-1000,Hyderabad,1,23,3,8,35,Warm
+Website,Intern,501-1000,Pune,1,21,6,7,35,Warm
+Google Ads,Specialist,51-200,Chennai,3,19,6,7,35,Warm
+Website,Director,1000+,Chennai,8,13,8,6,35,Warm
+Google Ads,Intern,11-50,Pune,1,28,1,5,35,Warm
+LinkedIn,Specialist,51-200,Kolkata,3,18,6,8,35,Warm
+Google Ads,,1000+,Mumbai,2,28,1,4,35,Warm
+Cold Call,Intern,51-200,Kolkata,1,27,1,6,35,Warm
+Referral,Coordinator,1-10,Pune,3,24,1,7,35,Warm
+Website,Head,1-10,Kolkata,7,21,1,6,35,Warm
+Website,Intern,1-10,Kolkata,1,27,1,6,35,Warm
+Cold Call,Founder,201-500,Pune,10,19,1,5,35,Warm
+Google Ads,Director,51-200,Unknown,8,17,3,7,35,Warm
+Event,Director,1-10,Bangalore,8,16,6,5,35,Warm
+Event,CEO,501-1000,Kolkata,10,18,1,6,35,Warm
+Cold Call,CEO,1000+,Delhi,10,21,1,3,35,Warm
+Cold Call,Specialist,1-10,Unknown,3,28,1,3,35,Warm
+Google Ads,CEO,201-500,Mumbai,10,18,1,6,35,Warm
+Cold Call,Specialist,201-500,Kolkata,3,24,3,5,35,Warm
+Referral,Analyst,201-500,Pune,4,21,1,9,35,Warm
+Cold Call,Manager,501-1000,Chennai,6,18,6,4,34,Warm
+Website,Coordinator,1000+,Bangalore,3,22,3,6,34,Warm
+Cold Call,Analyst,1000+,Mumbai,4,24,3,3,34,Warm
+Event,Head,1-10,Delhi,7,19,3,5,34,Warm
+Cold Call,Director,1000+,Pune,8,22,1,3,34,Warm
+Cold Call,Intern,201-500,Unknown,1,20,8,5,34,Warm
+Website,Founder,201-500,Bangalore,10,13,3,8,34,Warm
+Website,Analyst,201-500,Bangalore,4,19,3,8,34,Warm
+Event,Specialist,501-1000,Bangalore,3,24,1,6,34,Warm
+Event,Head,1-10,Delhi,7,21,1,5,34,Warm
+LinkedIn,Head,11-50,Hyderabad,7,15,6,6,34,Warm
+Google Ads,Coordinator,1000+,Pune,3,24,3,4,34,Warm
+Google Ads,Coordinator,501-1000,Bangalore,3,25,1,5,34,Warm
+Google Ads,Coordinator,201-500,Kolkata,3,22,3,6,34,Warm
+Event,Analyst,501-1000,Hyderabad,4,22,1,6,33,Warm
+Website,Director,1-10,Kolkata,8,18,1,6,33,Warm
+Cold Call,Director,11-50,Kolkata,8,18,3,4,33,Warm
+Event,Coordinator,1-10,Delhi,3,22,3,5,33,Warm
+Event,Coordinator,1000+,Kolkata,3,22,3,5,33,Warm
+Google Ads,Founder,11-50,Bangalore,10,17,1,5,33,Warm
+Event,VP,201-500,Kolkata,9,16,1,7,33,Warm
+Google Ads,VP,51-200,Hyderabad,9,16,1,7,33,Warm
+Referral,Specialist,201-500,Kolkata,3,18,3,9,33,Warm
+Website,VP,201-500,Chennai,9,13,3,8,33,Warm
+Event,Intern,11-50,Mumbai,1,18,8,6,33,Warm
+Cold Call,VP,1-10,Delhi,9,18,3,3,33,Warm
+LinkedIn,Founder,51-200,Chennai,10,14,1,8,33,Warm
+Event,Specialist,11-50,Bangalore,3,23,1,6,33,Warm
+Referral,Analyst,1000+,Kolkata,4,18,3,7,32,Warm
+Cold Call,Director,11-50,Unknown,8,19,1,4,32,Warm
+Google Ads,Founder,1000+,Hyderabad,10,17,1,4,32,Warm
+Cold Call,Coordinator,201-500,Mumbai,3,21,3,5,32,Warm
+Website,Analyst,1-10,Pune,4,21,1,6,32,Warm
+Cold Call,Analyst,501-1000,Chennai,4,23,1,4,32,Warm
+Cold Call,Coordinator,11-50,Hyderabad,3,23,1,4,31,Warm
+Google Ads,Head,501-1000,Hyderabad,7,18,1,5,31,Warm
+Event,VP,201-500,Kolkata,9,12,3,7,31,Warm
+Cold Call,Founder,201-500,Pune,10,15,1,5,31,Warm
+Event,Analyst,201-500,Mumbai,4,19,1,7,31,Warm
+Website,Manager,501-1000,Chennai,6,17,1,7,31,Warm
+Google Ads,VP,1-10,Kolkata,9,17,1,4,31,Warm
+Cold Call,Head,1-10,Kolkata,7,20,1,3,31,Warm
+LinkedIn,Specialist,1-10,Chennai,3,22,1,5,31,Warm
+Cold Call,Director,501-1000,Hyderabad,8,16,3,4,31,Warm
+Event,Intern,1000+,Pune,1,19,6,5,31,Warm
+Cold Call,Analyst,51-200,Pune,4,20,1,6,31,Warm
+Cold Call,Director,11-50,Kolkata,8,16,3,4,31,Warm
+Referral,Analyst,11-50,Delhi,4,17,1,8,30,Warm
+Event,Specialist,1000+,Unknown,3,21,1,5,30,Warm
+Event,Director,51-200,Bangalore,8,13,1,8,30,Warm
+LinkedIn,CEO,11-50,Pune,10,11,3,6,30,Warm
+LinkedIn,Analyst,51-200,Hyderabad,4,17,1,8,30,Warm
+LinkedIn,Intern,11-50,Chennai,1,22,1,6,30,Warm
+Referral,Founder,201-500,Hyderabad,10,8,3,9,30,Warm
+Referral,Intern,1-10,Delhi,1,19,3,7,30,Warm
+Event,Analyst,1000+,Pune,4,20,1,5,30,Warm
+Event,Head,201-500,Pune,7,15,1,7,30,Warm
+LinkedIn,Director,1000+,Chennai,8,11,6,5,30,Warm
+Google Ads,Head,11-50,Chennai,7,17,1,5,30,Warm
+LinkedIn,Manager,51-200,Mumbai,6,15,1,8,30,Warm
+Google Ads,Intern,501-1000,Kolkata,1,22,1,5,29,Warm
+Event,Head,1-10,Chennai,7,11,6,5,29,Warm
+Website,Specialist,501-1000,Kolkata,3,16,3,7,29,Warm
+Cold Call,Intern,1000+,Pune,1,24,1,3,29,Warm
+Google Ads,Intern,1000+,Mumbai,1,21,3,4,29,Warm
+Event,Head,11-50,Delhi,7,10,6,6,29,Warm
+Cold Call,Intern,11-50,Hyderabad,1,23,1,4,29,Warm
+Cold Call,Head,1-10,Kolkata,7,18,1,3,29,Warm
+Cold Call,Intern,201-500,Delhi,1,22,1,5,29,Warm
+Referral,CEO,11-50,Delhi,10,10,1,8,29,Warm
+Website,Specialist,11-50,Bangalore,3,18,1,7,29,Warm
+Event,Intern,201-500,Unknown,1,20,1,7,29,Warm
+Cold Call,VP,1-10,Bangalore,9,16,1,3,29,Warm
+Referral,CEO,1-10,Pune,10,9,3,7,29,Warm
+Event,CEO,1000+,Bangalore,10,12,1,5,28,Warm
+Cold Call,Manager,1-10,Pune,6,18,1,3,28,Warm
+Website,Coordinator,1000+,Hyderabad,3,18,1,6,28,Warm
+Referral,Director,1-10,Mumbai,8,12,1,7,28,Warm
+Event,Coordinator,501-1000,Pune,3,16,3,6,28,Warm
+Cold Call,Specialist,501-1000,Chennai,3,18,3,4,28,Warm
+Referral,Intern,51-200,Kolkata,1,16,1,10,28,Warm
+Google Ads,Specialist,1-10,Unknown,3,20,1,4,28,Warm
+Event,Analyst,1-10,Mumbai,4,18,1,5,28,Warm
+Referral,Specialist,1-10,Pune,3,16,1,7,27,Warm
+Google Ads,Analyst,501-1000,Bangalore,4,10,8,5,27,Warm
+LinkedIn,Intern,201-500,Delhi,1,18,1,7,27,Warm
+Cold Call,Specialist,1000+,Hyderabad,3,20,1,3,27,Warm
+LinkedIn,VP,1-10,Kolkata,9,12,1,5,27,Warm
+LinkedIn,Intern,201-500,Chennai,1,18,1,7,27,Warm
+Google Ads,Head,501-1000,Mumbai,7,11,3,5,26,Warm
+Event,VP,51-200,Hyderabad,9,3,6,8,26,Warm
+LinkedIn,Coordinator,1000+,Unknown,3,12,6,5,26,Warm
+Google Ads,Coordinator,201-500,Hyderabad,3,15,1,6,25,Warm
+LinkedIn,Analyst,501-1000,Chennai,4,14,1,6,25,Warm
+Google Ads,Intern,51-200,Chennai,1,16,1,7,25,Warm
+Event,Specialist,501-1000,Hyderabad,3,15,1,6,25,Warm
+LinkedIn,Director,1000+,Kolkata,8,11,1,5,25,Warm
+Google Ads,VP,501-1000,Chennai,9,10,1,5,25,Warm
+LinkedIn,Specialist,1000+,Pune,3,9,8,5,25,Warm
+LinkedIn,Coordinator,201-500,Pune,3,13,1,7,24,Cold
+Google Ads,Intern,51-200,Kolkata,1,15,1,7,24,Cold
+Google Ads,Intern,501-1000,Bangalore,1,17,1,5,24,Cold
+Website,Coordinator,1-10,Kolkata,3,12,3,6,24,Cold
+Google Ads,Specialist,11-50,Hyderabad,3,13,3,5,24,Cold
+Cold Call,Analyst,201-500,Chennai,4,11,3,5,23,Cold
+Website,CEO,1000+,Delhi,10,4,3,6,23,Cold
+Event,Analyst,11-50,Hyderabad,4,11,1,6,22,Cold
+Website,Head,11-50,Hyderabad,7,5,3,7,22,Cold
+Google Ads,Specialist,501-1000,Kolkata,3,13,1,5,22,Cold
+Event,Director,51-200,Mumbai,8,5,1,8,22,Cold
+Google Ads,Analyst,201-500,Hyderabad,4,8,3,6,21,Cold
+Cold Call,Head,51-200,Pune,7,7,1,6,21,Cold
+Google Ads,Intern,501-1000,Chennai,1,14,1,5,21,Cold
+Cold Call,Head,51-200,Hyderabad,7,7,1,6,21,Cold
+Event,Manager,501-1000,Kolkata,6,7,1,6,20,Cold
+Google Ads,Analyst,11-50,Mumbai,4,10,1,5,20,Cold
+Event,CEO,501-1000,Unknown,10,2,1,6,19,Cold
+Event,Specialist,201-500,Delhi,3,6,3,7,19,Cold
+Cold Call,VP,51-200,Mumbai,9,2,1,6,18,Cold
+Referral,Specialist,201-500,Kolkata,3,4,1,9,17,Cold
+Event,Intern,501-1000,Bangalore,1,9,1,6,17,Cold
+Referral,Specialist,1-10,Unknown,3,5,1,7,16,Cold
+Cold Call,Manager,11-50,Unknown,6,5,1,4,16,Cold
+Referral,Analyst,1000+,Bangalore,4,2,1,7,14,Cold
