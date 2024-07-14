@@ -27,7 +27,7 @@ df['JobTitle'] = df['JobTitle'].replace('', 'Not Specified')
 # ---------- Seniority Score ----------
 seniority_map = {
     'CEO': 10, 'Founder': 10, 'VP': 9, 'Director': 8, 'Head': 7,
-    'Manager': 6, 'Analyst': 4, 'Specialist': 3, 'Coordinator': 3, 'Intern': 1,
+    'Manager': 6, 'Analyst': 4, 'Specialist': 3, 'Coordinator': 3, 'Intern': 2,
     'Not Specified': 2
 }
 df['SeniorityScore'] = df['JobTitle'].map(seniority_map).fillna(2).astype(int)
