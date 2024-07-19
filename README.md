@@ -19,6 +19,7 @@ Each lead gets a total score and a priority tag — Hot, Warm, or Cold.
 ## Output
 - `leads_scored.csv` — 497 leads ranked by priority
 - `plots/priority_distribution.png` — visual breakdown
+![Priority Distribution](priority_distribution.png)
 
 
 ## Tools Used
